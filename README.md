@@ -86,7 +86,6 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vishwajeet0101&show_icons=true&hide_border=true&theme=transparent&title_color=F59E0B&icon_color=F59E0B&count_private=true&include_all_commits=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwajeet0101&layout=compact&hide_border=true&theme=transparent&title_color=F59E0B&langs_count=6&hide=java,html,plpgsql" alt="Top languages" />
 </p>
 

@@ -83,19 +83,7 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwajeet0101&layout=compact&hide_border=true&theme=transparent&title_color=F59E0B&langs_count=6&hide=java,html,plpgsql" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vishwajeet0101&hide_border=true&theme=transparent&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vishwajeet0101&bg_color=00000000&color=8b949e&line=F59E0B&point=F59E0B&area=true&hide_border=true" alt="Contribution graph" />
-</p>
+### 🐍 Contribution snake
 
 <!-- Snake animation: generated daily by .github/workflows/snake.yml into the `output` branch -->
 <p align="center">
